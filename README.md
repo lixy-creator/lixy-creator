@@ -1,15 +1,15 @@
-# Bonjour, je suis Fanny 👋
+# Hi, I'm Fanny 👋
 
-Développeuse passionnée, spécialisée dans le **développement mobile Android** et le **web**. J'apprends en construisant, et je partage ici mes projets.
+Passionate developer specializing in **Android mobile development** and the **web**. I learn by building, and I share my projects here.
 
-- 📱 Applications Android en **Kotlin** et **Java**
-- 🌐 Applications web en **PHP (MVC)** et **Java**
-- 🌱 En ce moment, j'apprends : Ktor, KMP, AI (on arrête jamais d'apprendre)
-- 💼 Ouverte aux opportunités : Freelanc
-- 🔗 Portfolio : [fannybatcho.com](https://fannybatcho.com/)
-- 📫 Me contacter : [Fanny Batcho](https://www.linkedin.com/in/fanny-batcho-24587394/)
+- 📱 Android apps in **Kotlin** and **Java**
+- 🌐 Web apps in **PHP (MVC)** and **Java**
+- 🌱 Currently learning: Ktor, KMP, AI (you never stop learning)
+- 💼 Open to opportunities: Freelance
+- 🔗 Portfolio: [fannybatcho.com](https://fannybatcho.com/)
+- 📫 Reach me: [Fanny Batcho](https://www.linkedin.com/in/fanny-batcho-24587394/)
 
-## 🛠️ Technologies
+## 🛠️ Tech stack
 
 ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat&logo=kotlin&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
@@ -19,10 +19,10 @@ Développeuse passionnée, spécialisée dans le **développement mobile Android
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 
-## 🚀 Projets mis en avant
+## 🚀 Featured projects
 
-| Projet | Description | Stack |
+| Project | Description | Stack |
 |---|---|---|
-| [Clean Explorer](https://github.com/lixy-creator/Clean-Explorer-s) | Application de sensibilisation à l'écologie : des missions à accomplir dans l'esprit d'un jeu de géolocalisation | Kotlin · Android |
-| [GSB Médecins](https://github.com/lixy-creator/Appli_android_GSB_Med) | Gestion des contacts médecins pour le laboratoire GSB | Java · Android |
-| [ConnectRs](https://github.com/lixy-creator/ConnectRs) | Connexion à une application via un réseau social (OAuth) | Java · Android |
+| [Clean Explorer](https://github.com/lixy-creator/Clean-Explorer-s) | App that raises environmental awareness through location-based missions, in the spirit of a geolocation game | Kotlin · Android |
+| [GSB Doctors](https://github.com/lixy-creator/Appli_android_GSB_Med) | Doctor contact management for the GSB laboratory | Java · Android |
+| [ConnectRs](https://github.com/lixy-creator/ConnectRs) | Sign in to an app with a social network account (OAuth) | Java · Android |
