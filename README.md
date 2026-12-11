@@ -7,7 +7,7 @@ Développeuse passionnée, spécialisée dans le **développement mobile Android
 - 🌱 En ce moment, j'apprends : _à compléter_
 - 💼 Ouverte aux opportunités : _à compléter (alternance, CDI, freelance…)_
 - 🔗 Portfolio : [fannybatcho.com](https://fannybatcho.com/)
-- 📫 Me contacter : _LinkedIn ou e-mail à compléter_
+- 📫 Me contacter : [Fanny Batcho](https://www.linkedin.com/in/fanny-batcho-24587394/)
 
 ## 🛠️ Technologies
 
