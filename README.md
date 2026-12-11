@@ -4,8 +4,8 @@ Développeuse passionnée, spécialisée dans le **développement mobile Android
 
 - 📱 Applications Android en **Kotlin** et **Java**
 - 🌐 Applications web en **PHP (MVC)** et **Java**
-- 🌱 En ce moment, j'apprends : _à compléter_
-- 💼 Ouverte aux opportunités : _à compléter (alternance, CDI, freelance…)_
+- 🌱 En ce moment, j'apprends : Ktor, KMP, AI (on arrête jamais d'apprendre)
+- 💼 Ouverte aux opportunités : Freelanc
 - 🔗 Portfolio : [fannybatcho.com](https://fannybatcho.com/)
 - 📫 Me contacter : [Fanny Batcho](https://www.linkedin.com/in/fanny-batcho-24587394/)
 
